@@ -73,11 +73,5 @@ npm run start:dev
 **Vladyslav Makhobei**
 
 * Student, Software Engineering (Specialty 121)
+* Technical Support Representative at GeeksForLess
 * Aspiring Support Engineer / DevOps
-
----
-
-```
-
----
-
